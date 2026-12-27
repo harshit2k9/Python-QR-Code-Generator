@@ -7,7 +7,7 @@ name = "qr-code-generator-python-hk"
 version = "1.0.0"
 description = "A configurable Python QR code generator with CLI and reusable API"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["PyQRCode>=1.2.1,<2", "pypng>=0.20220715.0"]
 keywords = ["qr", "qrcode", "generator", "cli", "wifi", "vcard"]
 classifiers = [
@@ -17,7 +17,6 @@ classifiers = [
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
