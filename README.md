@@ -100,18 +100,3 @@ python -m build
 ```
 
 GitHub Actions runs the test suite and builds distributions on Python 3.9–3.13.
-
-## PyPI publishing
-
-A GitHub Actions workflow is included for publishing tagged GitHub Releases through PyPI Trusted Publishing (OIDC); no long-lived PyPI token is stored in GitHub. Before the first release, configure the pending publisher on PyPI for:
-
-- Owner: `harshit2k9`
-- Repository: `QRCodeGeneratorPython`
-- Workflow: `publish.yml`
-- Environment: `pypi`
-
-Then publish a GitHub Release using the version in `pyproject.toml`. The first public upload still requires the PyPI project name to be available and the publisher to be configured by the account owner.
-
-## License
-
-No license has been declared for this repository yet. Please add a license before encouraging third-party reuse.
